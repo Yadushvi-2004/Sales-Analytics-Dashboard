@@ -5,10 +5,10 @@ Power BI Sales Dashboard with Insights &amp; Forecasting
 This project presents a comprehensive Sales Analytics Dashboard built using Power BI. It analyzes sales performance, customer behavior, and regional trends, along with forecasting future sales.
 
 # 📷 Dashboard Preview
-![Dashboard](dashboard.png)
+![Dashboard](Dashboard.png)
 
 # 📈 Forecasting Analysis
-![Forecasting](forecasting.png)
+![Forecasting](Forecasting.png)
 
 # 🔍 Key Insights
 - Technology category generated the highest revenue.
