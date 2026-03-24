@@ -8,7 +8,7 @@ This project presents a comprehensive Sales Analytics Dashboard built using Powe
 ![Dashboard](Dashboard.png)
 
 # 📈 Forecasting Analysis
-![Forecasting](Forecasting.png)
+![Forecasting](Forcasting.png)
 
 # 🔍 Key Insights
 - Technology category generated the highest revenue.
